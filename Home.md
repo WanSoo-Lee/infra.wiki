@@ -10,3 +10,10 @@ https://access.redhat.com/sites/default/files/attachments/rhel_5_6_7_cheatsheet_
 
 Understanding_LDAP 
 https://www.redbooks.ibm.com/redbooks/pdfs/sg244986.pdf
+
+OpenLDAP Admin guide 
+http://www.openldap.org/doc/admin24/OpenLDAP-Admin-Guide.pdf
+
+
+https://download.microsoft.com/download/7/C/E/7CED6910-C7B2-4196-8C55-208EE0B427E2/Windows_Server_2019_licensing_datasheet_EN_US.pdf
+
